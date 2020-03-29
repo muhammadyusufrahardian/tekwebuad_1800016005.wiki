@@ -17,6 +17,12 @@ kedua setelah itu maka akan menginstal CSSnya, lalu tunggu sampai proses instala
 ketiga setelah semua terinstal maka akan muncul pada local directory kalian
 ![3](https://user-images.githubusercontent.com/62318627/77296189-d39b4600-6d19-11ea-9870-7c49abc53559.png)
 
+ke empat buat tampilan baru dengan nama halaman utama dan disimpan pada folder src di project masing masing
+![image](https://user-images.githubusercontent.com/62318627/77847163-380c4880-71e5-11ea-96e2-490a76e36157.png)
+
+kalau di lihat hasilnya sebagai berikut
+![image](https://user-images.githubusercontent.com/62318627/77847216-7c97e400-71e5-11ea-88ab-ef1d1da16adc.png)
+
 setelah itu masuk kedalam servernya, dengan cara ketikkan ng serve
 ![4](https://user-images.githubusercontent.com/62318627/77297011-3ccf8900-6d1b-11ea-967a-9ba691a30a4a.png)
 
