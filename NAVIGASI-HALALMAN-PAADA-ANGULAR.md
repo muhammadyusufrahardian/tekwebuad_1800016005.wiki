@@ -65,8 +65,11 @@
 ![asasa](https://user-images.githubusercontent.com/62318627/77915643-04532080-72c2-11ea-90dc-46730441eaf6.PNG)
 
 ***
+setelahs emua dirasa sudah, langkah terahir tinggal meng UP data yang telah di edit ke git hub dengan cara sebagai berikut
 
+![WhatsApp Image 2020-03-30 at 21 45 08](https://user-images.githubusercontent.com/62318627/77927004-0375bb00-72d1-11ea-9977-181b63f4b0db.jpeg)
 
+***
 
     
     
