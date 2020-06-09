@@ -1,0 +1,189 @@
+=1 Tuliskan kode HTML untuk menampilkan form dibawah ini, dengan action merujuk
+ke file biodata.php dengan method POST :=
+ 
+https://user-images.githubusercontent.com/62318627/84156673-00970380-aa94-11ea-8d1f-2010da543a02.png
+
+=Tuliskan kode PHP untuk menangani input dari form di atas sehingga dapat menampilkan
+output sebagai berikut (contoh) :=
+https://user-images.githubusercontent.com/62318627/84156773-20c6c280-aa94-11ea-8e03-d508c67b98c9.png
+
+=Langkah mengerjakan :
+1. Buat kodingan untuk from, dan nanti di simpan dengan nama from.html
+
+Pertama buat kodingan input data NIM sama Nama pada from
+Kodingannya : =
+
+<html>
+
+<body>
+
+<form action="welcomes.php" method="post"> 
+
+NIM: <input type="text" name="nim"><br>
+
+Nama: <input type="text" name="nama"><br>
+
+=Kedua buat bagian radio button untuk jenis kelamin, kodingannya sebagai berikut :
+Jenis Kelamin : =
+
+<BR>      
+<input type=RADIO name="kelamin" value="L"> Laki-laki       
+<input type=RADIO name="kelamin" value="P"> Perempuan <BR>
+
+=Selanjutnya bagian prodi dapat menggunakan select, kodingannya sebagai berikut
+rogram Studi :=
+
+<SELECT NAME="prodi" > 
+<OPTION VALUE="Sisitem informasi">SISTEM INFORMASI   
+<OPTION VALUE="Fisika">FISIKA   
+<OPTION VALUE="Biologi">BIOLOGI    
+<OPTION VALUE="Matematikla">MATEMATIKA    
+ 
+
+=Terahir bagian submitnya, kodingannya cukup seperti ini :=
+
+<input type="submit">
+
+=Kalua sudah maka tampilannya seperti berikut :=
+
+https://user-images.githubusercontent.com/62318627/84158609-448b0800-aa96-11ea-9a35-e38454540c1d.png
+ 
+=2. buat kodingan untuk Tabel output beri nama table.php
+Cara buatnya seperti berikut : 
+
+Buat table seperti biasa lalu dalam table isikan pemanggil output yang sudah di isi, kodingannya seperti berikut :=
+
+<html>
+
+<style>
+
+table, th, td {
+
+  border: 1px solid black;
+
+}
+</style>
+
+<body><table style="width:50%">
+
+	<tr>
+    <td>NIM</td>
+    <td><?php echo $_POST["nim"]; ?></td> 
+     </tr>
+  <tr>
+    <td>Nama</td>
+    <td><?php echo $_POST["nama"]; ?></td>
+    </tr  <tr>
+    <td>Jenis Kelamin</td>
+    <td><?php echo $_POST["kelamin"]; ?></td>
+    </tr>
+  <tr>
+    <td>Program Studi</td>
+    <td><?php echo $_POST["prodi"]; ?></td>
+     </tr>
+</table>
+</body>
+</html>
+
+=Maka hasilnya akan seperti ini :=
+ 
+https://user-images.githubusercontent.com/62318627/84158715-61bfd680-aa96-11ea-9e31-4849ff725dd4.png
+
+
+=2. Buatlah form input dalam file HTML berikut ini :=
+
+formmhs.html
+<html>
+
+<body>
+
+<FORM ACTION ="mhs.php" method="POST">
+
+NIM : <INPUT TYPE=TEXT NAME="NIM"> <BR> <BR>
+
+Nama : <INPUT TYPE=TEXT NAME="NAMA"> <BR> <BR>
+
+Jenis Kelamin : <BR>
+
+<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="L"> Laki-laki <BR>
+
+<INPUT TYPE=RADIO NAME="KELAMIN" VALUE="P"> Perempuan <BR>
+
+Alamat : <BR>
+
+<TEXTAREA NAME="ALAMAT" ROWS=2 COLS=50> </TEXTAREA> <BR>
+
+Program Studi :
+
+<SELECT NAME="PRODI" >
+
+<OPTION VALUE="FIS">FISIKA
+
+<OPTION VALUE="BIO">BIOLOGI
+
+<OPTION VALUE="MAT">MATEMATIKA
+
+<OPTION VALUE="SI">SISTEM INFORMASI
+
+</SELECT>
+
+<BR>
+
+Bahasa Pemrograman yang dikuasai : <BR>
+
+<INPUT TYPE=CHECKBOX NAME="PASCAL/DELPHI" VALUE="NO"> PASCAL/DELPHI <BR>
+
+<INPUT TYPE=CHECKBOX NAME="C/C++" VALUE="NO"> C/C++ <BR>
+
+<INPUT TYPE=CHECKBOX NAME="VISUAL BASIC" VALUE="NO"> Visual Basic <BR>
+
+<INPUT TYPE=SUBMIT VALUE="Kirim!"><BR>
+
+</FORM>
+
+</body>
+
+</html>
+
+
+
+=Hingga bila di run hasilnya :=
+
+https://user-images.githubusercontent.com/62318627/84158804-7ac88780-aa96-11ea-8c55-914c808d6495.png
+ 
+=Kemudian buatlah file php dengan nama mhs.php untuk menangani input tadi
+sehingga menghasilkan tampilan seperti berikut (contoh) :=
+
+https://user-images.githubusercontent.com/62318627/84158968-b6635180-aa96-11ea-9916-0ac8ceb419be.png
+
+=Karena sudah ada kodingan form nya, maka kita tinggal buat kodingan tabelnya
+Caranya pakai saja kodingan nomer satu tadi lalu modifikasi bagian akhir untuk inputan Bahasa pemrograman, tambahi kodingan seperti berikut :=
+
+<td>Bahasa Pemrograman yang dikuasai        </td>
+
+    <td><?php if (isset($_POST['cek'])) {
+
+
+        $cek=$_POST['cek'];
+
+		echo "";
+
+        for ($i=0; $i < count($cek) ; $i++){
+
+            echo $cek[$i]."<br>";
+
+        }
+
+    }
+
+	?></td>
+
+     </tr>
+
+=Maka hasinya akan seperti berikut apa bila di run=
+ 
+https://user-images.githubusercontent.com/62318627/84159063-d135c600-aa96-11ea-891e-7ad5a2391c03.png
+
+
+
+terimakasih 
